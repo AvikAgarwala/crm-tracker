@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { MOCK_MACHINE_DATA } from '@/data/mock';
 import SummaryCards from '@/components/SummaryCards';
 import MachineList from '@/components/MachineList';
@@ -12,7 +13,7 @@ export default function Home() {
       {/* Header */}
       <header className="bg-white shadow-sm border-b border-gray-200">
         <div className="max-w-full px-4 py-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-between flex-wrap gap-4">
             <div className="flex items-center gap-3">
               <div className="bg-indigo-600 p-2 rounded-lg">
                 <svg
@@ -34,8 +35,31 @@ export default function Home() {
                 <p className="text-sm text-gray-600">Custom Hiring Centers - Machine Management</p>
               </div>
             </div>
+            
+            {/* Navigation Links */}
+            <nav className="flex items-center gap-2">
+              <Link
+                href="/"
+                className="px-4 py-2 bg-indigo-600 text-white rounded-lg text-sm font-medium hover:bg-indigo-700 transition"
+              >
+                Dashboard
+              </Link>
+              <Link
+                href="/mobile-access"
+                className="px-4 py-2 bg-white border border-gray-300 text-gray-700 rounded-lg text-sm font-medium hover:bg-gray-50 transition"
+              >
+                📱 Mobile Access
+              </Link>
+              <Link
+                href="/reports"
+                className="px-4 py-2 bg-white border border-gray-300 text-gray-700 rounded-lg text-sm font-medium hover:bg-gray-50 transition"
+              >
+                📊 Reports
+              </Link>
+            </nav>
+
             <div className="flex items-center gap-4">
-              <div className="text-right hidden sm:block">
+              <div className="text-right hidden lg:block">
                 <p className="text-sm text-gray-600">Last Updated</p>
                 <p className="text-sm font-semibold text-gray-900">
                   {new Date().toLocaleTimeString()}
