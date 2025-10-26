@@ -82,8 +82,10 @@ export default function LoginGate({ onLogin }: LoginGateProps) {
           </button>
         </form>
 
-        <div className="mt-6 text-center text-sm text-gray-500">
-          <p>Demo Mode - Click Sign In to access dashboard</p>
+        <div className="mt-6 text-center">
+          <p className="text-sm text-gray-600 bg-gray-50 rounded-lg px-4 py-2 border border-gray-200">
+            <span className="font-semibold text-indigo-600">Demo Mode:</span> Click Sign In to access dashboard
+          </p>
         </div>
       </div>
     </div>

@@ -234,12 +234,14 @@ export default function ReportsPage() {
                       {data.month}
                     </span>
                     <div className="flex-1 mx-4">
-                      <div className="bg-gray-200 rounded-full h-8 overflow-hidden">
+                      <div className="bg-gray-200 rounded-full h-8 overflow-hidden relative">
                         <div
-                          className={`${data.color} h-full flex items-center justify-end px-3 transition-all duration-500`}
+                          className={`${data.color} h-full transition-all duration-500`}
                           style={{ width: `${data.utilization}%` }}
                         >
-                          <span className="text-white font-bold text-sm">
+                        </div>
+                        <div className="absolute inset-0 flex items-center justify-end px-3">
+                          <span className="text-gray-900 font-bold text-sm drop-shadow-sm">
                             {data.utilization}%
                           </span>
                         </div>
